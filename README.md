@@ -4,7 +4,7 @@
 
 ## 本機開發
 
-使用 Node.js 24 LTS 和 pnpm。React Router 8 的最低 Node.js 版本為 22.22.0。
+首次設定時，pnpm 會安裝專案指定的 Node.js 24.11.0。之後直接執行 `pnpm dev`，pnpm 會以專案指定的 Node.js 啟動。
 
 ```sh
 pnpm install --frozen-lockfile
